@@ -1,5 +1,5 @@
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,react,php,java,spring,laravel,symfony,docker,mysql,linux,sass,figma,gulp&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,react,php,python,java,spring,django,flask,laravel,symfony,docker,mysql,linux,sass,figma,gulp&theme=light)](https://skillicons.dev)
 
 <div>
   <p>
